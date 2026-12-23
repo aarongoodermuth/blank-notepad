@@ -1,7 +1,7 @@
 <resources>
     <style name="Theme.BlankNotepad" parent="Theme.AppCompat.Light.NoActionBar">
-        <item name="android:windowBackground">#FFFFFF</item>
-        <item name="android:statusBarColor">#FFFFFF</item>
-        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">#008080</item>
+        <item name="android:statusBarColor">#008080</item>
+        <item name="android:navigationBarColor">#008080</item>
     </style>
 </resources>
