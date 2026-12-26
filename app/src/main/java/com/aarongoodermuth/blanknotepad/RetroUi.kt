@@ -35,6 +35,10 @@ object Retro {
         b.minimumHeight = dp(context, 56)
         b.setPadding(dp(context, 14), dp(context, 8), dp(context, 14), dp(context, 8))
         b.setOnClickListener { onClick() }
+        // D-pad (TV) focus highlight; touch behavior unchanged.
+        b.setOnFocusChangeListener { _, hasFocus ->
+            b.background = BevelDrawable(if (hasFocus) Color.rgb(255, 255, 204) else gray)
+        }
         return b
     }
 

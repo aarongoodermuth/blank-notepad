@@ -55,8 +55,10 @@ class MainActivity : AppCompatActivity() {
             Retro.dp(this, 24), Retro.dp(this, 24),
             Retro.dp(this, 24), Retro.dp(this, 96)
         )
+        var firstIcon: LinearLayout? = null
         for ((index, app) in apps.withIndex()) {
             val icon = makeIcon(app)
+            if (firstIcon == null) firstIcon = icon
             val params = GridLayout.LayoutParams(
                 GridLayout.spec(index / 2, 1f),
                 GridLayout.spec(index % 2, 1f)
@@ -155,6 +157,10 @@ class MainActivity : AppCompatActivity() {
         root.addView(taskbar, barParams)
 
         setContentView(root)
+        // On TV (leanback), start D-pad focus on the first desktop icon.
+        if (packageManager.hasSystemFeature("android.software.leanback")) {
+            firstIcon?.requestFocus()
+        }
     }
 
     private fun makeIcon(app: AppEntry): LinearLayout {
@@ -194,6 +200,13 @@ class MainActivity : AppCompatActivity() {
                 LinearLayout.LayoutParams.WRAP_CONTENT
             )
         )
+        // D-pad (TV) focus highlight; touch behavior unchanged.
+        box.setOnFocusChangeListener { _, hasFocus ->
+            glyph.background = BevelDrawable(
+                if (hasFocus) Color.rgb(255, 255, 204) else Retro.gray
+            )
+            label.setBackgroundColor(if (hasFocus) Retro.navy else Color.TRANSPARENT)
+        }
         return box
     }
 

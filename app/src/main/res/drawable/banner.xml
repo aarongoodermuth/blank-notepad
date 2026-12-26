@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV banner (320x180): teal desktop, gray beveled window, navy title bar.
+     Vector so it can be pushed as text; renders at banner size on Google TV. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- teal desktop -->
+    <path android:fillColor="#008080" android:pathData="M0,0h320v180h-320z" />
+    <!-- window drop shadow -->
+    <path android:fillColor="#004040" android:pathData="M52,32h224v124h-224z" />
+    <!-- gray window -->
+    <path android:fillColor="#C0C0C0" android:pathData="M44,24h224v124h-224z" />
+    <!-- bevel: white top/left, dark bottom/right -->
+    <path android:fillColor="#FFFFFF" android:pathData="M44,24h224v4h-224zM44,24h4v124h-4z" />
+    <path android:fillColor="#404040" android:pathData="M44,144h224v4h-224zM264,24h4v124h-4z" />
+    <!-- navy title bar -->
+    <path android:fillColor="#000080" android:pathData="M50,30h212v22h-212z" />
+    <!-- title bar close box -->
+    <path android:fillColor="#C0C0C0" android:pathData="M242,33h16v16h-16z" />
+    <!-- four app icon tiles -->
+    <path android:fillColor="#FFFFFF" android:pathData="M70,72h36v36h-36z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M122,72h36v36h-36z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M174,72h36v36h-36z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M226,72h36v36h-36z" />
+    <path android:fillColor="#808080" android:pathData="M70,104h36v4h-36zM122,104h36v4h-36zM174,104h36v4h-36zM226,104h36v4h-36z" />
+    <!-- taskbar -->
+    <path android:fillColor="#C0C0C0" android:pathData="M0,156h320v24h-320z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M0,156h320v3h-320z" />
+    <path android:fillColor="#DFDFDF" android:pathData="M8,161h52v14h-52z" />
+</vector>
